@@ -8,4 +8,5 @@ Route::get('/', function () {
 });
 
 Route::get('/siswa',[siswaController::class,'index']);
+Route::get('/siswa/tambah',[siswaController::class,'create']);
 
